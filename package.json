@@ -1,0 +1,16 @@
+{
+  "name": "mini-twitter",
+  "version": "1.0.0",
+  "description": "Mini twitter con Node.js, Express, Mongoose y MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Miguel Angel",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^1.14.1",
+    "express": "^4.13.3",
+    "mongoose": "^4.1.10"
+  }
+}
