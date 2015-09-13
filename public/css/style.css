@@ -1,0 +1,24 @@
+/*=============================================
+Estilos del mini twitter
+=============================================*/
+
+body{
+	background:#f4f6f9;
+}
+
+.navbar{
+	border-radius:0;
+}
+
+.cabecera-tweet{
+	margin-top:10px;
+}
+
+.texto-tweet{
+	margin:5px 0;
+	font-size:16px;
+}
+
+#timeline .btn-xs{
+	margin-top:5px;
+}
