@@ -36,6 +36,9 @@ cp .env.example .env
 
 ```bash
 docker compose up -d --build
+
+# Datos de ejemplo (opcional)
+docker compose exec app node seed.js
 ```
 
 | Servicio | URL                     |
