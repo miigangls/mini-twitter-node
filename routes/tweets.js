@@ -25,9 +25,13 @@ router.get('/', function(req, res){
 // Publicar un tweet
 router.post('/', function(req, res){
 
+	if(!req.body.texto || req.body.texto.trim() === ''){
+		return res.status(400).json({ error: 'El tweet no puede estar vacío' });
+	}
+
 	var tweet = new Tweet({
 		autor: req.body.autor,
-		texto: req.body.texto
+		texto: req.body.texto.trim()
 	});
 
 	tweet.save(function(err){
