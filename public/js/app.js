@@ -27,12 +27,21 @@ function cargar(){
 			var fecha = new Date(tweet.fecha);
 			var hora = fecha.toLocaleDateString() + ' ' + fecha.toLocaleTimeString();
 
+			var iniciales = tweet.autor.substring(0, 2).toUpperCase();
+
 			var item = $('<li class="list-group-item">').append(
-				$('<div>').append(
-					$('<strong>').text('@' + tweet.autor + ' '),
-					$('<small class="text-muted">').text(hora)
-				),
-				$('<p class="texto-tweet">').text(tweet.texto)
+				$('<div class="media">').append(
+					$('<div class="media-left">').append(
+						$('<span class="avatar">').text(iniciales)
+					),
+					$('<div class="media-body">').append(
+						$('<div>').append(
+							$('<strong>').text('@' + tweet.autor + ' '),
+							$('<small class="text-muted">').text(hora)
+						),
+						$('<p class="texto-tweet">').text(tweet.texto)
+					)
+				)
 			);
 
 			// Solo deja borrar los tweets propios

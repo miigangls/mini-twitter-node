@@ -22,3 +22,15 @@ body{
 #timeline .btn-xs{
 	margin-top:5px;
 }
+
+.avatar{
+	display:inline-block;
+	width:40px;
+	height:40px;
+	line-height:40px;
+	border-radius:50%;
+	background:#337ab7;
+	color:#fff;
+	font-weight:bold;
+	text-align:center;
+}
