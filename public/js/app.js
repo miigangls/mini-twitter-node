@@ -19,6 +19,8 @@ function cargar(){
 
 	$.getJSON('/api/tweets', function(tweets){
 
+		$('#total-tweets').text(tweets.length);
+
 		var lista = $('#timeline');
 		lista.empty();
 
